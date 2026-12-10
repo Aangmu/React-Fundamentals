@@ -1,7 +1,3 @@
-import FirstComponent from './exercises/01-describing-the-ui/01-first-component/App'
-
-function App() {
-  return <FirstComponent />
-}
+import App from './exercises/02-importing-and-exporting/App'
 
 export default App
