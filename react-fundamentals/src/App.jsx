@@ -1,30 +1,7 @@
-import './App.css'
-
-function Profile() {
-  return(
-    <div>
-      <h2>Padma Aangmu Lama</h2>
-      <p>IT Student</p>
-    </div>
-  )
-}
-
-function Gallery() {
-  return(
-    <section>
-      <h1>My Profile Gallery</h1>
-      <Profile/>
-      <Profile/>
-    </section>
-  )
-}
+import FirstComponent from './exercises/01-describing-the-ui/01-first-component/App'
 
 function App() {
-  return(
-    <div>
-      <Gallery/>
-    </div>
-  )
+  return <FirstComponent />
 }
 
 export default App
