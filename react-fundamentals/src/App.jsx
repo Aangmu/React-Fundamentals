@@ -1,3 +1,3 @@
-import App from './exercises/01-describing-the-ui/08-keeping-components-pure/App'
+import App from './exercises/01-describing-the-ui//09-your-ui-as-a-tree/App'
 
 export default App
