@@ -1,3 +1,3 @@
-import App from './exercises/02-adding-interactivity/03-render-and-commit/05-batching-state-updates/App'
+import App from './exercises/02-adding-interactivity/04-updating-objects-in-state/05-profile-editor/App'
 
 export default App
